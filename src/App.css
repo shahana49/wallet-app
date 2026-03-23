@@ -1,0 +1,104 @@
+body {
+  margin: 0;
+  background: #0f172a;
+  color: white;
+  font-family: Arial;
+}
+
+.dashboard {
+  display: flex;
+  padding: 20px;
+  gap: 20px;
+}
+
+.left, .right {
+  flex: 1;
+}
+
+.card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.buttons button {
+  margin-right: 10px;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #334155;
+  color: white;
+}
+
+.buttons button:hover {
+  background: #475569;
+}
+
+.input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: none;
+}
+
+.chart {
+  display: flex;
+  align-items: flex-end;
+  height: 180px;
+  gap: 4px;
+}
+
+.bar {
+  width: 6px;
+  border-radius: 3px;
+  transition: 0.3s;
+}
+
+.bar:hover {
+  opacity: 0.7;
+  transform: scaleY(1.1);
+}
+
+.banks {
+  margin-top: 10px;
+}
+
+.bank {
+  padding: 10px;
+  background: #334155;
+  margin-top: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.bank.active {
+  border: 2px solid #22c55e;
+  background: #1e293b;
+}
+
+.transaction {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+}
+
+.success {
+  color: #22c55e;
+}
+.balance-amount {
+  color: #22c55e;
+  font-size: 32px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.transaction small {
+  display: block;
+  margin-top: 3px;
+  color: #94a3b8;
+  font-size: 12px;
+}
